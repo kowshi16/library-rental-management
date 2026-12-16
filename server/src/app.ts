@@ -5,8 +5,13 @@ import authRoutes from "./routes/authRoutes";
 import cartRoutes from "./routes/cartRoutes";
 import orderRoutes from "./routes/orderRoutes";
 import { protect, AuthRequest } from "./middleware/authMiddleware";
+import cors from "cors";
 
 const app = express();
+
+app.use(cors({
+    origin: "http://localhost:5173",
+}));
 
 // Middleware
 app.use(express.json());
