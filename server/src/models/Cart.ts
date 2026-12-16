@@ -3,6 +3,7 @@ import mongoose, { Schema, Document } from "mongoose";
 interface ICart extends Document {
     user: mongoose.Types.ObjectId;
     items: {
+        _id?: mongoose.Types.ObjectId;
         book: mongoose.Types.ObjectId;
         format: string;
         quantity: number;
